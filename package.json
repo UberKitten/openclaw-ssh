@@ -1,0 +1,19 @@
+{
+  "name": "openclaw-ssh",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "validate": "node --check index.ts"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0",
+    "ssh2": "^1.16.0",
+    "ssh-config": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/ssh2": "^1.15.0"
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  }
+}

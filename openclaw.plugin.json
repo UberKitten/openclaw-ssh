@@ -1,0 +1,19 @@
+{
+  "id": "openclaw-ssh",
+  "name": "OpenClaw SSH",
+  "description": "Native SSH tool calls with connection pooling and background session support",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "maxConnections": {
+        "type": "number",
+        "default": 10
+      },
+      "idleTimeoutMs": {
+        "type": "number",
+        "default": 300000
+      }
+    }
+  }
+}
